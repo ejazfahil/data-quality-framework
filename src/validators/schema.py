@@ -1,4 +1,4 @@
-"""Schema validator 2023-08-30"""
+"""Schema validator 2023-10-18"""
 import pandas as pd
 from dataclasses import dataclass, field
 from typing import Dict, Any, List
