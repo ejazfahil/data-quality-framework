@@ -1,4 +1,4 @@
-# Quality Runbook 2023-10-13
+# Quality Runbook 2023-12-12
 
 ## Schema failure
 - Check upstream pipeline for column renames
