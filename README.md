@@ -1,3 +1,3 @@
 # data-quality-framework
 Lightweight data validation: schema checks, null/range assertions, row-count SLAs.
-_2023-10-18_
+_2023-12-19_
