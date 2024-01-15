@@ -1,4 +1,4 @@
-"""Row count SLA 2023-10-23"""
+"""Row count SLA 2024-01-15"""
 from dataclasses import dataclass
 import pandas as pd
 
