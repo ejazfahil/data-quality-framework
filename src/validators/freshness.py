@@ -1,4 +1,4 @@
-"""Freshness check 2023-11-06"""
+"""Freshness check 2024-01-30"""
 from datetime import datetime, timezone
 import pandas as pd
 
