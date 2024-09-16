@@ -1,13 +1,12 @@
-# Quality Runbook 2024-02-28
+# Runbook v2 2024-09-16
+
+## Referential integrity failure
+- Find orphan FK keys in the report
+- Trace upstream join or load DAG
+
+## Duplicate row failure
+- Check if dedup step ran in Airflow
+- Verify source system for duplicates
 
 ## Schema failure
-- Check upstream pipeline for column renames
-- Add migration to `schema/` dir
-
-## SLA row-count failure
-- Check Airflow DAG completed successfully
-- Check source system availability
-
-## Freshness failure
-- Check `_loaded_at` column in raw table
-- Re-trigger ingestion DAG
+- Check upstream for renamed/dropped columns
